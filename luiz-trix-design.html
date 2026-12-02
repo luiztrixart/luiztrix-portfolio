@@ -29,12 +29,9 @@ h1 em{font-style:normal;color:#9b9a91}
 .section-head p{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:0}
 .projects{display:grid;grid-template-columns:repeat(12,1fr);gap:22px 20px;padding-bottom:100px}
 .project{display:block;min-width:0}
-.project:nth-child(1){grid-column:span 7}
-.project:nth-child(2){grid-column:span 5}
-.project:nth-child(3),.project:nth-child(4),.project:nth-child(5){grid-column:span 4}
+.project:nth-child(1),.project:nth-child(2),.project:nth-child(3){grid-column:span 4}
 .cover{height:360px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;isolation:isolate;transition:transform .35s ease}
-.project:nth-child(2) .cover{height:360px}
-.project:nth-child(n+3) .cover{height:270px}
+.project:nth-child(2) .cover,.project:nth-child(3) .cover{height:360px}
 .project:hover .cover{transform:translateY(-4px)}
 .cover:after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.24);pointer-events:none}
 .cover .micro{position:absolute;left:28px;top:25px;font-size:9px;letter-spacing:.22em;text-transform:uppercase;z-index:2}
@@ -54,6 +51,8 @@ h1 em{font-style:normal;color:#9b9a91}
 .lulu{background:#f2efdf;color:#bd2827}
 .lulu .big{font:900 clamp(37px,4.5vw,60px)/.88 Impact,Arial,sans-serif;letter-spacing:.01em}
 .lulu .bread{position:absolute;bottom:36px;font-size:38px;letter-spacing:12px}
+.ruptura{background:#171717 url("assets/ruptura-thumb.png") center/cover no-repeat;color:#f2d3b7}
+.ruptura:after{display:none}
 .meta{display:flex;justify-content:space-between;align-items:start;padding:15px 2px 0;gap:12px}
 .meta h3{font:700 20px Georgia,serif;margin:0 0 6px}
 .meta p{margin:0;color:var(--muted);font-size:11px;letter-spacing:.04em}
@@ -65,7 +64,7 @@ h1 em{font-style:normal;color:#9b9a91}
 .contact{padding:58px 0 35px;display:flex;justify-content:space-between;align-items:center}
 .contact strong{font:700 25px Georgia,serif}
 .contact span{font-size:10px;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}
-@media(max-width:800px){.hero{grid-template-columns:1fr;gap:16px;padding:76px 0 56px}.hero-copy{max-width:560px}.projects{grid-template-columns:1fr 1fr}.project:nth-child(n){grid-column:span 1}.project:first-child{grid-column:span 2}.project:nth-child(n) .cover{height:260px}.project:first-child .cover{height:330px}.about-inner{display:block}.about-inner p{margin-bottom:0}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:16px;padding:76px 0 56px}.hero-copy{max-width:560px}.projects{grid-template-columns:1fr 1fr}.project:nth-child(n){grid-column:span 1}.project:nth-child(n) .cover{height:260px}.project:first-child .cover{height:260px}.about-inner{display:block}.about-inner p{margin-bottom:0}}
 @media(max-width:540px){.wrap{width:min(100% - 38px,1320px)}header{height:70px}nav{gap:13px;font-size:8px}.brand{font-size:11px}.hero{padding-top:60px}h1{font-size:62px}.section-head{align-items:start;gap:12px;flex-direction:column}.projects{grid-template-columns:1fr;gap:28px}.project:nth-child(n){grid-column:span 1}.project:nth-child(n) .cover,.project:first-child .cover{height:280px}.meta h3{font-size:18px}.contact{align-items:start;gap:16px;flex-direction:column}}
 
 /* Navegação global: retorno ao topo */
@@ -105,13 +104,13 @@ h1 em{font-style:normal;color:#9b9a91}
   transition:opacity .3s ease;
   z-index:5;
 }
-.project:nth-child(n+3)::after{height:270px}
+.project:nth-child(n+3)::after{height:360px}
 .project:hover::after,.project:focus-visible::after{opacity:1}
 .project:focus-visible{outline:2px solid var(--yellow);outline-offset:5px}
 @media(max-width:800px){
   .project .cover{filter:none!important;transform:none!important}
   .project::after{opacity:1;height:260px;font-size:10px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
-  .project:first-child::after{height:330px}
+  .project:first-child::after{height:260px}
 }
 @media(max-width:540px){
   .project::after{height:280px}
@@ -145,44 +144,21 @@ h1 em{font-style:normal;color:#9b9a91}
     </div>
 
     <div class="projects">
-      <article class="project" role="link" tabindex="0" onclick="location.href='loc-solar.html'" onkeydown="if(event.key==='Enter')location.href='loc-solar.html'" style="cursor:pointer">
+      <article class="project" role="link" tabindex="0" aria-label="Ver projeto LOC Solar" onclick="location.href='loc-solar.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='loc-solar.html'}">
         <div class="cover solar">
           <span class="micro" style="opacity:0">01 / Identidade visual</span>
         </div>
         <div class="meta"><div><h3>LOC Solar</h3><p>Mobilidade elétrica · Energia solar</p></div><span class="number">01</span></div>
       </article>
 
-      <article class="project" role="link" tabindex="0" aria-label="Ver projeto Duo Cucina" onclick="location.href='duo-cucina.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='duo-cucina.html'}" style="cursor:pointer">
-        <div class="cover duo" style="background:#821507 url('assets/duo-uniforme.png') center 42%/cover no-repeat">
-        </div>
+      <article class="project" role="link" tabindex="0" aria-label="Ver projeto Duo Cucina" onclick="location.href='duo-cucina.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='duo-cucina.html'}">
+        <div class="cover duo" style="background:#821507 url('assets/duo-uniforme.png') center 42%/cover no-repeat"></div>
         <div class="meta"><div><h3>Duo Cucina</h3><p>Panificação artesanal · Confeitaria</p></div><span class="number">02</span></div>
       </article>
 
-      <article class="project">
-        <div class="cover agata">
-          <span class="micro">03 / Identidade visual</span><span class="gem"></span>
-          <div class="big">ESPAÇO<br>AGATA</div>
-          <span class="sub">Estética · Cuidado · Equilíbrio</span>
-        </div>
-        <div class="meta"><div><h3>Espaço Agata</h3><p>Beleza · Bem-estar</p></div><span class="number">03</span></div>
-      </article>
-
-      <article class="project">
-        <div class="cover burg">
-          <span class="micro">04 / Branding</span><span class="stripes"></span>
-          <div class="big">THE<br>BURG.</div>
-          <span class="sub">Street food · Brooklyn attitude</span>
-        </div>
-        <div class="meta"><div><h3>THE BURG</h3><p>Hamburgueria · Cultura street</p></div><span class="number">04</span></div>
-      </article>
-
-      <article class="project">
-        <div class="cover lulu">
-          <span class="micro">05 / Identidade visual</span>
-          <div class="big">O PÃO<br>QUE LULU<br>AMASSOU</div>
-          <span class="bread">✳ ✳ ✳</span>
-        </div>
-        <div class="meta"><div><h3>O Pão que Lulu Amassou</h3><p>Panificação artesanal</p></div><span class="number">05</span></div>
+      <article class="project" role="link" tabindex="0" aria-label="Ver projeto RUPTURA" onclick="location.href='ruptura.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='ruptura.html'}">
+        <div class="cover ruptura"></div>
+        <div class="meta"><div><h3>RUPTURA</h3><p>Moda urbana · Branding · Direção de arte</p></div><span class="number">03</span></div>
       </article>
     </div>
   </section>
