@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f5ef">
+<title>DocMind — Luiz Trix</title>
+<style>
+:root{--paper:#f7f5ef;--ink:#20272b;--blue:#145384;--teal:#137b8a;--pale:#e9f0ef;--line:#d9dedb;--muted:#6c777b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1320px,calc(100% - 64px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.nav{display:flex;gap:28px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.hero{padding:58px 0 90px}.hero-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}
+h1{font:700 clamp(58px,8vw,112px)/.88 Arial,sans-serif;letter-spacing:-.075em;color:var(--blue);margin:16px 0 0}
+.hero-intro{max-width:370px;font-size:14px;line-height:1.8;color:#58666d;margin:0 0 5px}
+.browser{background:#fff;border:1px solid #d5dcdf;border-radius:13px;overflow:hidden;box-shadow:0 28px 70px rgba(20,54,73,.15)}
+.browser-bar{height:38px;background:#e9edef;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid #d8dfe1}
+.dot{width:8px;height:8px;border-radius:50%;background:#b8c2c6}.address{margin-left:12px;background:#f7f8f8;border-radius:20px;padding:5px 18px;font-size:9px;color:#78858b;flex:1}
+.hero-screen{height:540px;overflow:hidden;background:#0b5271}.hero-screen img{width:100%;height:auto;display:block}
+.hero-caption{display:flex;justify-content:space-between;padding:13px 2px 0;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.intro{background:var(--blue);color:white;padding:82px 0 88px}.intro-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:9%;align-items:start}.intro .eyebrow{color:#a9dce3}.intro h2{font:400 clamp(38px,5vw,68px)/.98 Georgia,serif;letter-spacing:-.05em;margin:0}.intro p{max-width:720px;color:#e0edf1;font-size:14px;line-height:1.95;margin:8px 0 0}
+.section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:34px}.section-head h2{font:400 clamp(38px,5vw,64px)/.95 Georgia,serif;letter-spacing:-.055em;margin:12px 0 0}.section-head p{max-width:390px;color:#68747a;font-size:12px;line-height:1.8;margin:0}
+.identity-board{width:100%;height:auto;display:block;box-shadow:0 22px 60px rgba(20,54,73,.08)}.caption{display:flex;justify-content:space-between;gap:20px;margin-top:14px;color:#778187;font-size:9px;letter-spacing:.15em;text-transform:uppercase}
+.site-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:26px;align-items:stretch}.site-card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 18px 50px rgba(20,54,73,.09);min-width:0}.site-card img{width:100%;height:100%;display:block;object-fit:cover;object-position:top}.site-card.large{height:680px}.site-side{display:grid;grid-template-rows:1fr 1fr;gap:26px}.site-side .site-card{height:327px}.site-card figcaption{padding:13px 16px;border-top:1px solid var(--line);font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#647078}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.feature{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 14px 40px rgba(20,54,73,.07)}.feature .screen{height:390px;overflow:hidden;background:#e9eff0}.feature img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.feature figcaption{padding:17px 18px 19px;border-top:1px solid var(--line)}.feature strong{font-size:12px;display:block;margin-bottom:6px;color:var(--blue)}.feature span{font-size:10px;color:var(--muted);line-height:1.6}
+.palette{background:#eaf0ee;padding:86px 0}.swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}.swatch{height:90px;border-radius:5px}.swatch-label{font-size:10px;font-weight:700;text-transform:uppercase;margin-top:10px}.swatch-label span{display:block;font-weight:400;color:var(--muted);margin-top:4px}
+.closing{padding:95px 0 105px;text-align:center}.closing h2{font:400 clamp(42px,6vw,78px)/.95 Georgia,serif;letter-spacing:-.055em;margin:20px auto;max-width:900px}.closing p{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+footer{height:78px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:850px){.wrap{width:calc(100% - 40px)}.hero-top{display:block}.hero-intro{margin-top:22px}.hero-screen{height:430px}.intro-grid{grid-template-columns:1fr;gap:25px}.site-grid{grid-template-columns:1fr}.site-card.large{height:560px}.site-side{grid-template-columns:1fr 1fr;grid-template-rows:1fr}.site-side .site-card{height:360px}.feature-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{width:calc(100% - 32px)}header{height:68px}.nav{gap:13px;font-size:8px}.hero{padding:42px 0 65px}.hero-screen{height:360px}.hero-screen img{width:auto;height:100%;max-width:none;transform:translateX(-20%)}.intro{padding:65px 0}.section{padding:68px 0}.section-head{display:block}.section-head p{margin-top:18px}.site-card.large{height:420px}.site-side{grid-template-columns:1fr;grid-template-rows:auto}.site-side .site-card{height:360px}.feature-grid{grid-template-columns:1fr}.feature .screen{height:420px}.swatches{grid-template-columns:repeat(2,1fr)}footer{height:auto;padding:22px 0;gap:12px;align-items:flex-start;flex-direction:column}.closing{padding:70px 0}}
+</style></head>
+<body><div class="wrap">
+<header><a class="brand" href="index.html">Luiz Trix</a><nav class="nav"><a href="luiz-trix-design.html">Design</a><a href="fotografia.html">Fotografia</a><a href="luiz-trix-design.html#projetos">Projetos</a></nav></header>
+<main>
+<section class="hero">
+ <div class="hero-top"><div><div class="eyebrow">Projeto interno · Identidade visual · Plataforma digital</div><h1>DocMind.</h1></div><p class="hero-intro">Uma marca para aproximar profissionais de saúde e pacientes por meio de tecnologia, conhecimento e conexão.</p></div>
+ <div class="browser"><div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><div class="address">docmind.com.br</div></div><div class="hero-screen"><img src="assets/docmind/web-home.jpg" alt="Página inicial da plataforma DocMind"></div></div>
+ <div class="hero-caption"><span>Website · Página inicial</span><span>01 / Experiência digital</span></div>
+</section>
+<section class="intro"><div class="wrap intro-grid"><div class="eyebrow">01 / Visão do projeto</div><div><h2>Os melhores da saúde, em conexão.</h2><p>DocMind combina “Doc”, referência ao universo médico, e “Mind”, associado à mente e às redes de conexão. A identidade visual traduz essa união em um símbolo que aproxima estruturas tecnológicas e linhas orgânicas. O projeto reúne estratégia de marca e experiência digital para conectar pacientes a profissionais de saúde.</p></div></div></section>
+<section class="section"><div class="section-head"><div><div class="eyebrow">02 / Identidade visual</div><h2>Uma marca construída<br>para conectar.</h2></div><p>O símbolo une linhas firmes e estruturadas a traços fluidos, representando tecnologia, pensamento e colaboração.</p></div><img class="identity-board" src="assets/docmind/docmind-identity.png" alt="Prancha de identidade visual DocMind, com logotipo, conceito, paleta e tipografia"><div class="caption"><span>Identidade visual · Conceito e sistema de marca</span><span>DocMind / Os melhores da saúde</span></div></section>
+<section class="section" style="padding-top:20px"><div class="section-head"><div><div class="eyebrow">03 / Plataforma web</div><h2>Uma experiência para<br>cada perfil.</h2></div><p>Recortes das principais áreas do site mostram como a identidade se desdobra em diferentes jornadas: apresentação, busca de profissionais e gestão da conta.</p></div>
+ <div class="site-grid">
+  <figure class="site-card large"><img src="assets/docmind/web-home.jpg" alt="Página inicial DocMind com apresentação e cadastro de profissionais e pacientes"><figcaption>01 / Home · Apresentação da plataforma</figcaption></figure>
+  <div class="site-side">
+   <figure class="site-card"><img src="assets/docmind/web-search.jpg" alt="Área de busca de profissionais por especialidade e localização"><figcaption>02 / Busca de profissionais</figcaption></figure>
+   <figure class="site-card"><img src="assets/docmind/web-account.jpg" alt="Painel de conta do profissional"><figcaption>03 / Área do profissional</figcaption></figure>
+  </div>
+ </div>
+</section>
+<section class="section" style="padding-top:20px"><div class="section-head"><div><div class="eyebrow">04 / Interface e navegação</div><h2>Informação clara.<br>Fluxos objetivos.</h2></div><p>Elementos de navegação, acesso e relatórios organizam as funcionalidades da plataforma em uma linguagem visual consistente.</p></div>
+ <div class="feature-grid">
+  <figure class="feature"><div class="screen"><img src="assets/docmind/web-search.jpg" alt="Tela de busca de profissionais"></div><figcaption><strong>Busca e descoberta</strong><span>Filtros por especialidade, cidade e estado para facilitar a conexão.</span></figcaption></figure>
+  <figure class="feature"><div class="screen"><img src="assets/docmind/web-account.jpg" alt="Tela de gestão da conta"></div><figcaption><strong>Gestão de conta</strong><span>Acesso a dados, plano e recursos administrativos.</span></figcaption></figure>
+  <figure class="feature"><div class="screen"><img src="assets/docmind/web-reports.jpg" alt="Tela de relatórios"></div><figcaption><strong>Relatórios</strong><span>Áreas de acompanhamento e organização de contatos.</span></figcaption></figure>
+ </div>
+</section>
+<section class="palette"><div class="wrap"><div class="section-head" style="margin:0"><div><div class="eyebrow">05 / Sistema cromático</div><h2>Confiança em cada tom.</h2></div><p>Azuis reforçam segurança e credibilidade; o azul-esverdeado adiciona proximidade e energia ao sistema.</p></div><div class="swatches">
+ <div><div class="swatch" style="background:#145384"></div><div class="swatch-label">Classic blue<span>#145384</span></div></div>
+ <div><div class="swatch" style="background:#137B8A"></div><div class="swatch-label">Azul-verde<span>#137B8A</span></div></div>
+ <div><div class="swatch" style="background:#FFFFFF;border:1px solid #d5d9d7"></div><div class="swatch-label">Branco<span>#FFFFFF</span></div></div>
+ </div></div></section>
+<section class="closing"><div class="eyebrow">DocMind / Projeto interno</div><h2>Os melhores da saúde.</h2><p>IDENTIDADE VISUAL · CONCEITO · SISTEMA DE MARCA · PLATAFORMA WEB</p></section>
+</main><footer><span>Luiz Trix / Portfólio</span><span>Design · Branding · Experiência digital</span></footer>
+</div></body></html>
