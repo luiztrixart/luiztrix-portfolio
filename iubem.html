@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#063f58">
+<title>IUBEM — Luiz Trix</title>
+<meta name="description" content="Projeto interno de identidade visual, aplicativo e plataforma web para o ecossistema digital de saúde Iubem.">
+<style>
+:root{--deep:#063f58;--blue:#087d9a;--cyan:#21b8d0;--aqua:#a6e5e8;--paper:#f4f8f8;--ink:#082e40;--muted:#66818a;--line:rgba(8,46,64,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1320px,calc(100% - 64px));margin:auto}
+.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.16em;text-transform:uppercase}.brand{font-weight:700;letter-spacing:.22em}.topbar nav{display:flex;gap:28px;color:var(--muted)}.topbar nav a:hover{color:var(--ink)}
+.hero{padding:46px 0 34px}.hero-kicker,.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}.hero-board{position:relative;min-height:560px;display:flex;align-items:center;overflow:hidden;border-radius:18px;padding:64px;background:#06364f url("assets/iubem/hero-heart-clean.jpg") no-repeat right center;background-size:auto 100%;box-shadow:0 24px 70px rgba(4,47,66,.15);color:#fff}.hero-board:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06364f 0%,rgba(6,63,88,.98) 31%,rgba(6,63,88,.78) 58%,rgba(6,63,88,.18) 100%)}.hero-brand{position:relative;z-index:1;width:min(52%,560px)}.hero-brand img{width:min(100%,430px);display:block;filter:drop-shadow(0 8px 18px rgba(0,0,0,.12))}.hero-brand p{max-width:460px;font-size:clamp(18px,2vw,26px);line-height:1.35;margin:34px 0 0;color:#f0fbfc;text-shadow:0 2px 12px rgba(0,0,0,.35)}.hero-label{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#a8e7e8;margin-bottom:28px}.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end;padding:72px 0 84px}.intro h1{font:700 clamp(58px,9vw,120px)/.86 Georgia,serif;letter-spacing:-.075em;margin:16px 0 0;color:var(--deep)}.intro h1 span{color:var(--cyan)}.intro-copy{font-size:16px;line-height:1.8;color:#45616a;max-width:510px}.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.tags span{border:1px solid var(--line);border-radius:30px;padding:9px 13px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.section{padding:86px 0;border-top:1px solid var(--line)}.section.dark{background:var(--deep);color:#f4fbfb}.section.dark .eyebrow,.section.dark .copy{color:#b5d4dc}.section-head{display:grid;grid-template-columns:1fr .8fr;gap:50px;align-items:end;margin-bottom:42px}.section h2{font:700 clamp(42px,6vw,76px)/.94 Georgia,serif;letter-spacing:-.06em;margin:12px 0 0}.copy{font-size:14px;line-height:1.85;color:#58717a;max-width:520px}.logo-panel{display:grid;grid-template-columns:1fr .9fr;gap:28px;align-items:center}.logo-card{background:#fff;border-radius:16px;padding:50px;display:flex;align-items:center;justify-content:center;min-height:310px}.logo-card img{width:min(100%,560px);height:auto}.logo-note{padding:20px 0}.logo-note h3{font:700 28px Georgia,serif;margin:0 0 14px}.logo-note p{color:#b5d4dc;line-height:1.8;font-size:14px}.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.swatch{height:105px;border-radius:10px;display:flex;align-items:end;padding:12px;color:#fff;font-size:10px;letter-spacing:.08em}.swatch:nth-child(3),.swatch:nth-child(4){color:var(--ink)}
+.screen-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.screen{margin:0;overflow:hidden;border-radius:14px;background:#fff;box-shadow:0 10px 34px rgba(4,47,66,.09)}.screen img{width:100%;height:100%;display:block;object-fit:cover;object-position:top}.screen figcaption{padding:14px 16px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.screen.tall{grid-column:span 4}.screen.wide{grid-column:span 8}.screen.half{grid-column:span 6}.screen img{max-height:760px;object-fit:contain;background:#edf3f4}.web-shot{width:100%;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.18)}.care-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}.care-copy h2{margin-bottom:20px}.care-copy p{line-height:1.85;color:#b5d4dc;font-size:14px}.care-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.care-points div{border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:16px;font-size:12px;color:#eaf7f8}.closing{padding:100px 0;background:linear-gradient(125deg,#063f58,#087d9a 58%,#21b8d0);color:#fff}.closing h2{font:700 clamp(52px,8vw,100px)/.9 Georgia,serif;letter-spacing:-.07em;margin:18px 0 28px}.closing p{max-width:520px;line-height:1.8;color:#d8f0f2}.footer{padding:28px 0;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:800px){.wrap{width:calc(100% - 38px)}.hero-board{min-height:460px;padding:34px;background-size:auto 100%;background-position: right center}.hero-board:before{background:linear-gradient(90deg,#06364f 0%,rgba(6,63,88,.94) 45%,rgba(6,63,88,.45) 100%)}.hero-brand{width:62%}.topbar{height:68px}.topbar nav{gap:14px;font-size:8px}.intro,.section-head,.logo-panel,.care-panel{grid-template-columns:1fr;gap:22px}.intro{padding:55px 0}.section{padding:65px 0}.screen.tall{grid-column:span 6}.screen.wide{grid-column:span 12}.care-panel{gap:32px}.logo-card{min-height:220px;padding:28px}}
+@media(max-width:520px){.hero-board{min-height:540px;padding:28px;background-size:auto 70%;background-position:right bottom}.hero-board:before{background:linear-gradient(180deg,#063f58 0%,rgba(6,63,88,.98) 42%,rgba(6,63,88,.72) 100%)}.hero-brand{width:100%;align-self:flex-start}.hero-brand img{width:76%;max-width:290px}.hero-brand p{font-size:18px;margin-top:20px;max-width:300px}.topbar nav a:nth-child(2),.topbar nav a:nth-child(3){display:none}.hero{padding-top:24px}.hero-board{border-radius:10px}.intro h1{font-size:64px}.intro-copy{font-size:14px}.screen.tall,.screen.half{grid-column:span 12}.screen-grid{gap:14px}.swatches{grid-template-columns:1fr 1fr}.swatch{height:82px}.care-points{grid-template-columns:1fr}.footer{flex-direction:column}.closing{padding:75px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+/* Iubem app gallery: interactive phone mockups */
+.app-gallery-page{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}.app-gallery-page[hidden]{display:none}.gallery-carousel{position:relative}.gallery-controls{display:flex;justify-content:flex-end;gap:10px;margin-top:26px}.gallery-controls button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.42);background:transparent;color:#fff;font-size:23px;cursor:pointer;transition:background .2s ease,transform .2s ease}.gallery-controls button:hover:not(:disabled){background:rgba(255,255,255,.14);transform:translateX(2px)}.gallery-controls button:disabled{opacity:.25;cursor:default}
+.app-shot{margin:0;min-width:0;cursor:zoom-in;position:relative}
+.phone-frame{background:#111b20;border:7px solid #111b20;border-radius:30px;padding:5px;box-shadow:0 22px 48px rgba(0,0,0,.28);overflow:hidden;transition:transform .3s ease,box-shadow .3s ease}
+.app-shot:hover .phone-frame{transform:translateY(-7px) rotate(-.5deg);box-shadow:0 30px 58px rgba(0,0,0,.36)}
+.phone-frame img{width:100%;height:auto;display:block;border-radius:19px;background:#eef2f2}
+.app-shot figcaption{padding:15px 4px 0;color:#b5d4dc;font-size:10px;letter-spacing:.13em;text-transform:uppercase;display:flex;justify-content:space-between;gap:10px}
+.app-shot figcaption span:last-child{color:#64d2dc}
+.gallery-note{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:0 0 30px;color:#b5d4dc;font-size:12px;line-height:1.7}
+.gallery-note strong{color:#fff;font-weight:600}
+.app-lightbox{position:fixed;inset:0;background:rgba(2,17,25,.94);z-index:1000;display:none;align-items:center;justify-content:center;padding:24px}
+.app-lightbox.open{display:flex}
+.lightbox-inner{width:min(92vw,1050px);height:min(88vh,850px);display:grid;grid-template-columns:54px minmax(0,1fr) 54px;align-items:center;gap:18px}
+.lightbox-stage{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}
+.lightbox-stage img{height:min(76vh,760px);max-width:100%;width:auto;object-fit:contain;border-radius:22px;box-shadow:0 20px 70px rgba(0,0,0,.5);background:#eef2f2}
+.lightbox-caption{color:#e7f7f8;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:16px;text-align:center}
+.lightbox-btn,.lightbox-close{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:white;width:48px;height:48px;border-radius:50%;font-size:25px;cursor:pointer;display:grid;place-items:center}
+.lightbox-close{position:absolute;right:26px;top:24px;font-size:27px}
+.lightbox-btn:hover,.lightbox-close:hover{background:rgba(255,255,255,.2)}
+@media(max-width:800px){.app-gallery-page{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.lightbox-inner{grid-template-columns:40px minmax(0,1fr) 40px;gap:8px}.lightbox-btn{width:38px;height:38px}}
+@media(max-width:520px){.app-gallery-page{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.phone-frame{border-width:5px;border-radius:22px;padding:4px}.phone-frame img{border-radius:14px}.app-shot figcaption{font-size:8px;letter-spacing:.08em}.app-lightbox{padding:12px}.lightbox-inner{height:84vh;grid-template-columns:32px minmax(0,1fr) 32px;gap:4px}.lightbox-btn{width:30px;height:30px;font-size:18px}.lightbox-stage img{height:72vh;max-width:100%}.lightbox-close{right:14px;top:12px;width:38px;height:38px}}
+
+
+/* Iubem Care: editorial desktop showcase */
+.hero-board{background-size:auto 100%;background-position:right center;background-repeat:no-repeat}
+.hero-board:before{background:linear-gradient(90deg,#06364f 0%,rgba(6,63,88,.97) 33%,rgba(6,63,88,.78) 58%,rgba(6,63,88,.18) 100%)}
+.hero-brand p{color:#f0fbfc;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.care-section{background:#f2f6f8;color:#0b3447}
+.care-heading{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:46px}
+.care-heading h2{font:700 clamp(58px,8vw,104px)/.88 Georgia,serif;letter-spacing:-.075em;margin:14px 0 0;color:#0b3447}
+.care-heading-copy p{max-width:620px;font-size:15px;line-height:1.85;color:#294d5c;margin:0}
+.care-heading .care-points{margin-top:22px}
+.care-heading .care-points div{border-color:rgba(11,52,71,.18);color:#234958;background:rgba(255,255,255,.48)}
+.imac-stage{width:min(100%,1120px);margin:0 auto;perspective:1400px;position:relative;padding:0 4%}
+.imac{position:relative;background:linear-gradient(145deg,#e7e9eb,#aeb5ba);border:2px solid #aeb5ba;border-radius:22px 22px 12px 12px;padding:13px 13px 18px;box-shadow:0 32px 70px rgba(10,45,60,.2)}
+.imac-camera{position:absolute;top:5px;left:50%;width:5px;height:5px;border-radius:50%;background:#59646b;transform:translateX(-50%);z-index:2}
+.imac-screen{height:clamp(300px,48vw,620px);overflow:hidden;background:#fff;border-radius:9px 9px 2px 2px}
+.imac-screen img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.imac-chin{height:22px;display:flex;align-items:center;justify-content:center;color:#899197;font-size:13px}
+.imac-neck{width:19%;height:65px;margin:0 auto;background:linear-gradient(90deg,#aab1b6,#e8eaec 45%,#b7bec2);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.imac-foot{width:34%;height:14px;margin:-1px auto 0;border-radius:50% 50% 5px 5px;background:linear-gradient(#c5cbd0,#929ba1);box-shadow:0 10px 18px rgba(10,45,60,.12)}
+.care-detail{width:min(100%,760px);margin:38px 2% 0 auto;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:26px}
+.care-detail-image{height:230px;overflow:hidden;border-radius:12px;background:#fff;box-shadow:0 18px 42px rgba(10,45,60,.12)}
+.care-detail-image img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.care-detail-caption{display:flex;flex-direction:column;gap:10px;color:#0b3447}
+.care-detail-caption span{font-size:9px;letter-spacing:.18em;color:#6b8995}
+.care-detail-caption strong{font:700 27px/1.1 Georgia,serif}
+@media(max-width:800px){.care-heading{grid-template-columns:1fr;gap:24px}.imac-stage{padding:0}.imac{padding:8px 8px 12px;border-radius:14px 14px 8px 8px}.imac-screen{height:52vw;min-height:250px}.care-detail{width:90%;grid-template-columns:1fr;margin:28px auto 0}.care-detail-image{height:190px}.care-detail-caption strong{font-size:23px}}
+@media(max-width:520px){.hero-board{background-size:auto 70%;background-position:right bottom}.hero-board:before{background:linear-gradient(180deg,#063f58 0%,rgba(6,63,88,.98) 42%,rgba(6,63,88,.72) 100%)}.hero-brand p{color:#fff}.imac-screen{height:62vw;min-height:210px}.imac-neck{height:40px}.care-detail{width:100%}}
+
+</style></head><body>
+<header class="topbar wrap"><a class="brand" href="index.html">LUIZ TRIX</a><nav><a href="#marca">Marca</a><a href="#app">Aplicativo</a><a href="#care">Iubem Care</a><a href="luiz-trix-design.html">← Design</a></nav></header>
+<main>
+<section class="hero wrap"><div class="hero-kicker">Projeto interno · Branding / App / Web</div><div class="hero-board"><div class="hero-brand"><div class="hero-label">Um ecossistema digital de saúde</div><img src="assets/iubem/logo-original-transparent.png" alt="Marca original Iubem"><p>Conectando pacientes, profissionais e cuidado em uma experiência integrada.</p><div class="tags"><span>Branding</span><span>App</span><span>Web</span><span>UX/UI</span></div></div></div></section>
+<section class="intro wrap"><div><div class="eyebrow">Ecossistema digital de saúde</div><h1>Cuidado que<br><span>conecta.</span></h1></div><div class="intro-copy">Um projeto interno desenvolvido para conectar pacientes, profissionais de saúde e cuidadores em uma experiência digital integrada. O trabalho contemplou a criação da marca Iubem, o aplicativo para pacientes e a plataforma web Iubem Care.<div class="tags"><span>Identidade visual</span><span>Aplicativo</span><span>Website</span><span>UX/UI</span></div></div></section>
+<section class="section" id="marca"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">01 / Identidade visual</div><h2>Uma marca para<br>cuidar e aproximar.</h2></div><p class="copy">O símbolo combina referências de localização e cuidado em saúde. A assinatura visual usa formas arredondadas e uma transição cromática entre azul e turquesa para construir uma presença próxima, leve e tecnológica.</p></div><div class="logo-panel reveal"><div class="logo-card"><img src="assets/iubem/logo-original-transparent.png" alt="Logotipo original Iubem"></div><div class="logo-note"><h3>Iubem</h3><p>Identidade visual original do projeto. A marca se desdobra em Iubem Care para a experiência voltada a profissionais de enfermagem e cuidadores.</p><div class="swatches"><div class="swatch" style="background:#59c5d4">#59C5D4</div><div class="swatch" style="background:#00aee0">#00AEE0</div><div class="swatch" style="background:#a1dce0">#A1DCE0</div><div class="swatch" style="background:#f2f6f8">#F2F6F8</div></div></div></div></div></section>
+<section class="section dark" id="app"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">02 / Aplicativo do paciente</div><h2>Saúde em um<br>único lugar.</h2></div><p class="copy">A experiência do aplicativo reúne serviços e informações do paciente: agendamento de consultas, acolhimento, atendimento domiciliar, telemedicina, histórico e outras funcionalidades.</p></div><div class="gallery-note reveal"><span><strong>Explore a experiência do paciente.</strong><br>Veja três telas por vez. Use a seta para avançar e toque em uma tela para ampliar.</span><span id="galleryCount">01–03 / 06</span></div>
+<div class="gallery-carousel reveal" id="appGallery">
+<div class="app-gallery-page is-active" data-page="0">
+<figure class="app-shot" data-index="0"><div class="phone-frame"><img src="assets/iubem/app-01.jpg" alt="Tela inicial do aplicativo Iubem"></div><figcaption><span>01 / Home do paciente</span><span>↗</span></figcaption></figure>
+<figure class="app-shot" data-index="1"><div class="phone-frame"><img src="assets/iubem/app-02.jpg" alt="Lista de profissionais e agendamento"></div><figcaption><span>02 / Profissionais</span><span>↗</span></figcaption></figure>
+<figure class="app-shot" data-index="2"><div class="phone-frame"><img src="assets/iubem/app-04.jpg" alt="Seleção de data e horário para consulta"></div><figcaption><span>03 / Seleção de horário</span><span>↗</span></figcaption></figure>
+</div>
+<div class="app-gallery-page" data-page="1" hidden>
+<figure class="app-shot" data-index="3"><div class="phone-frame"><img src="assets/iubem/app-05.jpg" alt="Confirmação de consulta agendada"></div><figcaption><span>04 / Consulta confirmada</span><span>↗</span></figcaption></figure>
+<figure class="app-shot" data-index="4"><div class="phone-frame"><img src="assets/iubem/app-06.jpg" alt="Perfil e dados do paciente"></div><figcaption><span>05 / Perfil do paciente</span><span>↗</span></figcaption></figure>
+<figure class="app-shot" data-index="5"><div class="phone-frame"><img src="assets/iubem/app-09.jpg" alt="Calendário de consultas"></div><figcaption><span>06 / Calendário</span><span>↗</span></figcaption></figure>
+</div>
+<div class="gallery-controls"><button type="button" id="galleryPrev" aria-label="Mostrar as três primeiras telas" disabled>←</button><button type="button" id="galleryNext" aria-label="Mostrar as três próximas telas">→</button></div>
+</div></div></section>
+<section class="section care-section" id="care"><div class="wrap">
+<div class="care-heading reveal"><div><div class="eyebrow">03 / Plataforma web</div><h2>Iubem Care.</h2></div><div class="care-heading-copy"><p>Uma frente complementar criada para aproximar profissionais de enfermagem e cuidadores de pessoas que precisam de atendimento. A plataforma reúne cadastro profissional, busca por especialidade e localização, perfis e ferramentas de gestão.</p><div class="care-points"><div>Cadastro profissional</div><div>Busca por especialidade</div><div>Conexão com pacientes</div><div>Área e relatórios</div></div></div></div>
+<div class="imac-stage reveal"><div class="imac"><div class="imac-camera"></div><div class="imac-screen"><img src="assets/iubem/care-01.jpg" alt="Página inicial original do Iubem Care apresentada em um iMac"></div><div class="imac-chin"><span></span></div></div><div class="imac-neck"></div><div class="imac-foot"></div></div>
+<div class="care-detail reveal"><div class="care-detail-image"><img src="assets/iubem/care-04.jpg" alt="Tela original de cadastro e perfil profissional do Iubem Care"></div><div class="care-detail-caption"><span>DETALHE DA PLATAFORMA</span><strong>Cadastro e gestão profissional</strong></div></div>
+</div></section>
+<section class="closing"><div class="wrap"><div class="eyebrow" style="color:#c9f1f2">IUBEM / Projeto interno</div><h2>Conectar é<br>uma forma de cuidar.</h2><p>Marca, aplicativo e plataforma web desenvolvidos como partes de um mesmo ecossistema digital de saúde.</p></div></section>
+</main>
+<div class="app-lightbox" id="appLightbox" aria-hidden="true" role="dialog" aria-label="Galeria de telas do aplicativo">
+<button class="lightbox-close" id="lightboxClose" aria-label="Fechar">×</button>
+<div class="lightbox-inner"><button class="lightbox-btn" id="lightboxPrev" aria-label="Tela anterior">‹</button><div class="lightbox-stage"><img id="lightboxImage" src="" alt=""><div class="lightbox-caption" id="lightboxCaption"></div></div><button class="lightbox-btn" id="lightboxNext" aria-label="Próxima tela">›</button></div></div>
+<footer class="footer wrap"><span>Luiz Trix · Design & Branding</span><a href="luiz-trix-design.html">Voltar aos projetos ↗</a><span>Projeto interno · Iubem</span></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+(()=>{
+ const pages=[...document.querySelectorAll('.app-gallery-page')],count=document.getElementById('galleryCount'),prevPage=document.getElementById('galleryPrev'),nextPage=document.getElementById('galleryNext');
+ let page=0;
+ const render=()=>{pages.forEach((p,i)=>{p.hidden=i!==page;p.classList.toggle('is-active',i===page)});count.textContent=page===0?'01–03 / 06':'04–06 / 06';prevPage.disabled=page===0;nextPage.disabled=page===1;};
+ prevPage.addEventListener('click',()=>{page=0;render()});nextPage.addEventListener('click',()=>{page=1;render()});
+ const shots=[...document.querySelectorAll('.app-shot')],box=document.getElementById('appLightbox'),img=document.getElementById('lightboxImage'),cap=document.getElementById('lightboxCaption');
+ const closeBtn=document.getElementById('lightboxClose'),prev=document.getElementById('lightboxPrev'),next=document.getElementById('lightboxNext');
+ let current=0,touchX=0;
+ const show=i=>{current=(i+shots.length)%shots.length;const source=shots[current].querySelector('img');img.src=source.src;img.alt=source.alt;cap.textContent=shots[current].querySelector('figcaption span').textContent+' · '+(current+1)+' / '+shots.length;};
+ const open=i=>{show(i);box.classList.add('open');box.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';closeBtn.focus();};
+ const close=()=>{box.classList.remove('open');box.setAttribute('aria-hidden','true');document.body.style.overflow='';};
+ shots.forEach((s,i)=>{s.addEventListener('click',()=>open(i));s.setAttribute('tabindex','0');s.setAttribute('role','button');s.setAttribute('aria-label','Ampliar '+s.querySelector('figcaption span').textContent);s.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i);}});});
+ prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));closeBtn.addEventListener('click',close);
+ box.addEventListener('click',e=>{if(e.target===box)close();});
+ document.addEventListener('keydown',e=>{if(!box.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1);});
+ box.addEventListener('touchstart',e=>{touchX=e.changedTouches[0].screenX;},{passive:true});
+ box.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-touchX;if(Math.abs(dx)>45)show(current+(dx<0?1:-1));},{passive:true});
+})();
+</script>
+</body></html>

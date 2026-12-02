@@ -29,7 +29,7 @@ h1 em{font-style:normal;color:#9b9a91}
 .section-head p{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:0}
 .projects{display:grid;grid-template-columns:repeat(12,1fr);gap:22px 20px;padding-bottom:100px}
 .project{display:block;min-width:0}
-.project:nth-child(1),.project:nth-child(2),.project:nth-child(3){grid-column:span 4}
+.project:nth-child(1),.project:nth-child(2),.project:nth-child(3),.project:nth-child(4){grid-column:span 4}
 .cover{height:360px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;isolation:isolate;transition:transform .35s ease}
 .project:nth-child(2) .cover,.project:nth-child(3) .cover{height:360px}
 .project:hover .cover{transform:translateY(-4px)}
@@ -52,6 +52,7 @@ h1 em{font-style:normal;color:#9b9a91}
 .lulu .big{font:900 clamp(37px,4.5vw,60px)/.88 Impact,Arial,sans-serif;letter-spacing:.01em}
 .lulu .bread{position:absolute;bottom:36px;font-size:38px;letter-spacing:12px}
 .ruptura{background:#171717 url("assets/ruptura-thumb.png") center/cover no-repeat;color:#f2d3b7}
+.iubem{background:#07536a url("assets/iubem-thumb.jpg") center/cover no-repeat;color:#fff}
 .ruptura:after{display:none}
 .meta{display:flex;justify-content:space-between;align-items:start;padding:15px 2px 0;gap:12px}
 .meta h3{font:700 20px Georgia,serif;margin:0 0 6px}
@@ -159,6 +160,11 @@ h1 em{font-style:normal;color:#9b9a91}
       <article class="project" role="link" tabindex="0" aria-label="Ver projeto RUPTURA" onclick="location.href='ruptura.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='ruptura.html'}">
         <div class="cover ruptura"></div>
         <div class="meta"><div><h3>RUPTURA</h3><p>Moda urbana · Branding · Direção de arte</p></div><span class="number">03</span></div>
+      </article>
+
+      <article class="project" role="link" tabindex="0" aria-label="Ver projeto IUBEM" onclick="location.href='iubem.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='iubem.html'}">
+        <div class="cover iubem"></div>
+        <div class="meta"><div><h3>IUBEM</h3><p>Projeto interno · Marca · App · Website</p></div><span class="number">04</span></div>
       </article>
     </div>
   </section>
