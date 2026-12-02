@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b160d">
+<title>O Pão que Lulu Amassou — Identidade Visual | Luiz Trix</title>
+<meta name="description" content="Projeto de identidade visual para O Pão que Lulu Amassou, uma marca de panificação artesanal criada a partir de um gesto de afeto.">
+<style>
+:root{--red:#c62828;--cream:#f6eed9;--ink:#25150e;--brown:#2b160d;--muted:#6b4b35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--brown);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.page{width:min(100%,1440px);margin:auto;background:var(--cream);overflow:hidden}
+.kicker,.eyebrow,.label,.concept strong,.palette strong{font-family:Arial,Helvetica,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+.hero{min-height:610px;display:grid;grid-template-columns:36% 64%;background:var(--brown);color:var(--cream);position:relative}
+.hero-copy{padding:48px 5.2vw 54px 6.3vw;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+.kicker{font-size:13px;line-height:1.5;font-weight:700}
+.red-rule{width:44px;height:4px;background:var(--red);margin:20px 0 32px}
+.logo-light{width:min(100%,350px);height:auto;object-fit:contain;filter:brightness(0) invert(1);mix-blend-mode:screen}
+.hero-tagline{font-size:clamp(18px,2vw,26px);font-style:italic;line-height:1.25;margin:30px 0 0;max-width:320px}
+.hero-photo{min-height:610px;position:relative}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--brown),transparent 20%),linear-gradient(0deg,rgba(30,14,7,.18),transparent 40%)}
+.hero-photo img{object-position:54% center}
+.paper{background:var(--cream);position:relative;padding:62px 5.8% 58px;display:grid;grid-template-columns:1.12fr .72fr 1.08fr;gap:4.2%;align-items:stretch}
+.paper:before{content:"";position:absolute;left:-2%;right:-2%;top:-15px;height:32px;background:var(--cream);border-radius:48% 52% 0 0/45% 65% 0 0;transform:rotate(-.3deg)}
+.story h1{font-size:clamp(38px,4.2vw,58px);line-height:.98;font-weight:400;margin:0 0 22px;letter-spacing:-.035em}
+.story .lead{font-size:clamp(22px,2.4vw,30px);font-style:italic;color:var(--red);line-height:1.14;margin:0 0 26px}
+.story p:not(.lead){font-size:clamp(16px,1.5vw,19px);line-height:1.36;margin:0 0 16px}
+.details{border-left:1px solid rgba(91,57,31,.22);padding-left:28px}
+.eyebrow{font:700 15px Arial,sans-serif;letter-spacing:.06em;margin:0 0 16px}
+.concept{display:flex;gap:18px;align-items:center;margin-bottom:26px}
+.wheat{font-size:54px;color:#b57a25;line-height:1}
+.concept p{font-size:18px;line-height:1.38;margin:0}
+.palette{border-top:1px solid rgba(91,57,31,.18);padding-top:18px;margin-top:18px}
+.swatches{display:flex;gap:16px;margin-top:16px}
+.swatch{flex:1;min-width:0}
+.swatch i{display:block;height:54px;border-radius:5px;margin-bottom:8px}
+.swatch strong{font-size:11px;letter-spacing:.04em;display:block}
+.swatch small{font:11px Arial,sans-serif;display:block;margin-top:3px}
+.type-note{border-top:1px solid rgba(91,57,31,.18);padding-top:18px;margin-top:20px}
+.type-note p{font-size:18px;line-height:1.3;margin:0}
+.process-photo{min-height:420px;position:relative}
+.process-photo img{position:absolute;inset:0}
+.packaging{background:#21120b;position:relative;min-height:390px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:34px 4%}
+.packaging .pack-img{height:330px;mix-blend-mode:normal}
+.packaging .pack-copy{color:var(--cream);padding:24px 5vw}
+.packaging h2{font-size:clamp(32px,4vw,52px);font-weight:400;line-height:1.02;margin:0 0 16px}
+.packaging p{font-size:19px;line-height:1.4;color:#e6d6b8;max-width:390px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--cream)}
+.gallery figure{margin:0;height:340px;overflow:hidden}
+.gallery img{transition:transform .7s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:18px;bottom:18px;color:white;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px #000}
+.gallery figure{position:relative}
+.footer{background:var(--brown);color:var(--cream);padding:40px 6%;display:flex;justify-content:space-between;align-items:center;font:12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.footer a{color:var(--cream);text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:4px}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-copy{padding:34px 8% 38px}
+ .logo-light{width:230px}
+ .hero-photo{min-height:360px;grid-row:1}
+ .hero-photo:after{background:linear-gradient(0deg,var(--brown),transparent 30%)}
+ .paper{grid-template-columns:1fr 1fr;padding:48px 7% 42px;gap:28px}
+ .story{grid-column:1/-1}
+ .details{padding-left:20px}
+ .process-photo{min-height:360px}
+ .packaging{grid-template-columns:1fr;padding:28px 7%}
+ .packaging .pack-img{height:280px}
+ .packaging .pack-copy{padding:20px 0 10px}
+ .gallery{grid-template-columns:1fr 1fr}
+ .gallery figure{height:280px}
+ .gallery figure:last-child{grid-column:1/-1}
+}
+@media(max-width:480px){
+ .hero-photo{min-height:290px}
+ .paper{grid-template-columns:1fr}
+ .story{grid-column:auto}
+ .details{border-left:0;border-top:1px solid rgba(91,57,31,.22);padding:24px 0 0}
+ .process-photo{min-height:390px}
+ .gallery{grid-template-columns:1fr}
+ .gallery figure,.gallery figure:last-child{height:320px;grid-column:auto}
+ .footer{gap:16px;align-items:flex-start;flex-direction:column}
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="kicker">Projeto<br>Identidade visual</div>
+      <div class="red-rule"></div>
+      <img class="logo-light" src="assets/lulu/logo-cream.png" alt="O Pão que Lulu Amassou">
+      <p class="hero-tagline">Mais que pão, uma história de afeto.</p>
+    </div>
+    <div class="hero-photo"><img src="assets/lulu/hero-bread.jpg" alt="Pão artesanal de fermentação natural, com casca dourada"></div>
+  </header>
+
+  <section class="paper">
+    <div class="story">
+      <h1>O Pão que<br>Lulu Amassou</h1>
+      <p class="lead">Mais que pão, uma<br>história de afeto.</p>
+      <p>Uma marca de panificação artesanal que nasce de um gesto simples e cheio de significado: o apelido carinhoso que a filha deu ao Luiz, carinhosamente chamado de Lulu.</p>
+      <p>O Pão que Lulu Amassou é o encontro entre o fazer manual, o sabor do tempo e o afeto que transforma o pão em memória.</p>
+    </div>
+    <div class="details">
+      <div class="concept">
+        <div>
+          <div class="eyebrow">Conceito</div>
+          <div class="red-rule" style="margin:0 0 14px"></div>
+        </div>
+      </div>
+      <div class="concept">
+        <div class="wheat">❧</div>
+        <p>Artesanal<br>Afetiva<br>Autêntica<br>Familiar</p>
+      </div>
+      <div class="palette">
+        <div class="eyebrow">Paleta cromática</div>
+        <div class="swatches">
+          <div class="swatch"><i style="background:#c62828"></i><strong>VERMELHO</strong><small>#C62828</small></div>
+          <div class="swatch"><i style="background:#f6eed9"></i><strong>CREME</strong><small>#F6EED9</small></div>
+        </div>
+      </div>
+      <div class="type-note">
+        <div class="eyebrow">Tipografia</div>
+        <p>Lettering autoral,<br>desenhado à mão.</p>
+      </div>
+    </div>
+    <div class="process-photo"><img src="assets/lulu/dough-stretch.jpg" alt="Mãos trabalhando a massa artesanal"></div>
+  </section>
+
+  <section class="packaging">
+    <div class="pack-img"><img src="assets/lulu/packaging.png" alt="Aplicações da identidade visual em embalagens de papel kraft"></div>
+    <div class="pack-copy">
+      <div class="eyebrow">Identidade em uso</div>
+      <h2>Feito à mão.<br>Feito com afeto.</h2>
+      <p>A identidade ganha vida nas embalagens, nas etiquetas e em cada detalhe que acompanha o pão até a mesa.</p>
+    </div>
+  </section>
+
+  <section class="gallery" aria-label="Fotografias dos produtos artesanais">
+    <figure><img src="assets/lulu/savory-rolls.jpg" alt="Pães salgados artesanais"><figcaption>Feito à mão</figcaption></figure>
+    <figure><img src="assets/lulu/stuffed-bread.jpg" alt="Pão recheado artesanal"><figcaption>Recheio generoso</figcaption></figure>
+    <figure><img src="assets/lulu/focaccia.jpg" alt="Focaccia artesanal com tomates"><figcaption>Tempo e cuidado</figcaption></figure>
+  </section>
+  <footer class="footer"><span>Luiz Trix · Design & Direção de arte</span><a href="https://luiztrix.art">luiztrix.art</a></footer>
+</main>
+</body>
+</html>

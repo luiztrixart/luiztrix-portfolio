@@ -48,9 +48,8 @@ h1 em{font-style:normal;color:#9b9a91}
 .burg{background:#171717;color:#f4c500}
 .burg .big{font:900 clamp(50px,6vw,78px)/.8 Arial,sans-serif;letter-spacing:-.08em}
 .burg .stripes{position:absolute;inset:auto 0 0;height:30%;background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(242,189,0,.18) 18px 21px)}
-.lulu{background:#f2efdf;color:#bd2827}
-.lulu .big{font:900 clamp(37px,4.5vw,60px)/.88 Impact,Arial,sans-serif;letter-spacing:.01em}
-.lulu .bread{position:absolute;bottom:36px;font-size:38px;letter-spacing:12px}
+.lulu{background:#2b160d url("assets/lulu-thumb.jpg") center/cover no-repeat;color:#f6eed9}
+.lulu:after{border-color:rgba(246,238,217,.45)}
 .ruptura{background:#171717 url("assets/ruptura-thumb.png") center/cover no-repeat;color:#f2d3b7}
 .iubem{background:#07536a url("assets/iubem-thumb.jpg") center/cover no-repeat;color:#fff}
 .ruptura:after{display:none}
@@ -138,6 +137,13 @@ h1 em{font-style:normal;color:#9b9a91}
 @media(max-width:800px){.project:nth-child(7){grid-column:span 1}.project:nth-child(7) .cover{height:260px}}
 @media(max-width:540px){.project:nth-child(7){grid-column:span 1}.project:nth-child(7) .cover{height:280px}}
 
+/* O PÃO QUE LULU AMASSOU — projeto 09 */
+.lulu{background:#2b160d url("assets/lulu-thumb.jpg") center/cover no-repeat;color:#f6eed9}
+.lulu:after{border-color:rgba(246,238,217,.45)}
+.project:nth-child(9){grid-column:span 4}.project:nth-child(9) .cover{height:360px}
+@media(max-width:800px){.project:nth-child(9){grid-column:span 1}.project:nth-child(9) .cover{height:260px}}
+@media(max-width:540px){.project:nth-child(9){grid-column:span 1}.project:nth-child(9) .cover{height:280px}}
+
 /* THE BURG — projeto 08 */
 .theburg{background:#0a0a0a url("assets/theburg-thumb.jpg") center/cover no-repeat;color:#ffee00}
 .theburg:after{border-color:rgba(255,238,0,.35)}
@@ -214,6 +220,11 @@ h1 em{font-style:normal;color:#9b9a91}
       <article class="project" role="link" tabindex="0" aria-label="Ver projeto THE BURG" onclick="location.href='the-burg.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='the-burg.html'}">
         <div class="cover theburg"></div>
         <div class="meta"><div><h3>THE BURG</h3><p>Food · Branding · Cultura urbana</p></div><span class="number">08</span></div>
+      </article>
+
+      <article class="project" role="link" tabindex="0" aria-label="Ver projeto O Pão que Lulu Amassou" onclick="location.href='o-pao-que-lulu-amassou.html'" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();location.href='o-pao-que-lulu-amassou.html'}">
+        <div class="cover lulu"></div>
+        <div class="meta"><div><h3>O Pão que Lulu Amassou</h3><p>Panificação artesanal · Identidade visual</p></div><span class="number">09</span></div>
       </article>
     </div>
   </section>
