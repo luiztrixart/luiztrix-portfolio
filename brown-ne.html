@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff5a43">
+<meta name="description" content="BROWN-NÉ?! — marca de verdade para produto de verdade. Branding, identidade visual e aplicações por Luiz Trix.">
+<title>BROWN-NÉ?! — Branding | Luiz Trix</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#ff5a43;--yellow:#ffd400;--brown:#351008;--cream:#fff1d8;--ink:#24100b;--sans:'DM Sans',Arial,sans-serif;--condensed:'Barlow Condensed',Impact,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.portfolio-nav-shell{position:relative;z-index:20;width:100%;background:var(--yellow);color:var(--brown);border-bottom:1px solid rgba(53,16,8,.18)}
+.portfolio-nav{width:min(1240px,calc(100% - 64px));min-height:78px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.portfolio-brand{display:inline-flex;align-items:center;gap:12px;color:var(--brown);font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.portfolio-mark{width:7px;height:7px;background:var(--brown);transform:rotate(45deg);flex:0 0 auto}
+.portfolio-links{display:flex;align-items:center;gap:30px;color:rgba(53,16,8,.68);font:10px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.portfolio-links a{transition:color .2s ease}.portfolio-links a:hover,.portfolio-links a.active{color:var(--coral)}
+.portfolio-whatsapp{display:inline-flex;align-items:center;gap:8px}.portfolio-whatsapp svg{width:18px;height:18px;fill:currentColor}
+.wrap{width:min(1320px,calc(100% - 64px));margin:auto}
+.hero{position:relative;min-height:clamp(390px,48vw,650px);background:var(--coral);overflow:hidden;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;width:min(48vw,650px);aspect-ratio:1;border-radius:50%;background:var(--yellow);right:7%;top:50%;transform:translateY(-50%);opacity:.98}
+.hero-inner{position:relative;z-index:1;width:min(1320px,calc(100% - 64px));margin:auto;display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:5vw}
+.hero-brand{padding-left:clamp(8px,4vw,60px)}
+.hero-brand img{width:min(100%,470px);height:auto;filter:drop-shadow(0 8px 0 rgba(53,16,8,.08))}
+.hero-brand p{margin:26px 0 0;color:var(--brown);font:800 clamp(13px,1.35vw,18px)/1.25 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.hero-mascot{width:100%;max-height:590px;object-fit:contain}
+.intro{background:var(--yellow);padding:clamp(58px,8vw,112px) 0}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:8vw;align-items:end}
+.eyebrow{font:800 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;margin-bottom:22px}
+.intro h1{font:900 clamp(58px,9vw,132px)/.82 var(--condensed);letter-spacing:-.045em;text-transform:uppercase;margin:0;max-width:850px;color:var(--brown)}
+.intro h1 span{color:var(--coral)}
+.intro-copy{max-width:460px;font-size:clamp(15px,1.4vw,19px);line-height:1.55;font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tags span{border:1px solid var(--brown);border-radius:99px;padding:9px 13px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.manifesto{background:var(--brown);color:var(--cream);padding:clamp(65px,9vw,130px) 0}
+.manifesto-inner{display:grid;grid-template-columns:.6fr 1.4fr;gap:6vw;align-items:start}
+.manifesto .eyebrow{color:var(--yellow)}
+.manifesto h2{font:900 clamp(42px,6.8vw,92px)/.88 var(--condensed);letter-spacing:-.03em;text-transform:uppercase;margin:0}
+.manifesto h2 em{color:var(--yellow);font-style:normal}
+.manifesto p{max-width:480px;font-size:15px;line-height:1.7;color:rgba(255,241,216,.78);margin:28px 0 0}
+.visual{background:var(--coral);padding:clamp(45px,7vw,90px) 0}
+.visual-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}
+.visual-head h2{font:900 clamp(44px,6vw,78px)/.88 var(--condensed);letter-spacing:-.035em;text-transform:uppercase;margin:0;color:var(--brown)}
+.visual-head p{max-width:300px;font-size:13px;line-height:1.5;margin:0}
+.visual-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:12px}
+.visual-grid img{width:100%;height:100%;object-fit:cover}
+.visual-main{min-height:480px;background:#f2e8d5}
+.visual-side{display:grid;grid-template-rows:1fr 1fr;gap:12px;min-height:480px}
+.visual-side figure{margin:0;min-height:0;overflow:hidden;background:#f2e8d5}
+.visual-side img{height:100%;min-height:230px}
+.product-section{background:var(--yellow);padding:clamp(55px,8vw,105px) 0}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.product-card{margin:0;background:var(--cream);overflow:hidden}
+.product-card img{width:100%;height:clamp(220px,28vw,390px);object-fit:cover;transition:transform .5s ease}
+.product-card:hover img{transform:scale(1.035)}
+.product-card figcaption{padding:17px 18px;font:800 11px/1.2 var(--sans);letter-spacing:.13em;text-transform:uppercase}
+.closing{background:var(--coral);padding:clamp(70px,10vw,145px) 0;color:var(--brown)}
+.closing h2{font:900 clamp(54px,10vw,140px)/.8 var(--condensed);letter-spacing:-.045em;text-transform:uppercase;margin:0;max-width:1000px}
+.closing h2 span{color:var(--yellow)}
+.closing-bottom{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-top:55px;padding-top:20px;border-top:1px solid rgba(53,16,8,.4);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.closing-bottom a{border-bottom:1px solid currentColor;padding-bottom:5px}
+.footer{background:#131930;color:#f2e8d5;padding:26px 0}
+.footer .wrap{display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+
+/* Apresentação mais limpa: marca e mascote, sem cartaz ou excesso de texto. */
+.intro-grid{align-items:center}
+.intro-copy{font-size:clamp(17px,1.55vw,21px)}
+.intro-wordmark{width:min(330px,82%);height:auto;object-fit:contain;margin:0 0 26px;}
+.manifesto-inner{grid-template-columns:.85fr 1.15fr;gap:7vw;align-items:center}
+.manifesto-mascot{display:flex;align-items:center;justify-content:center;min-width:0}
+.manifesto-mascot img{width:min(100%,520px);max-height:570px;object-fit:contain}
+.manifesto-copy{min-width:0}
+.visual-head p{max-width:390px;font-size:15px;line-height:1.65}
+.visual-art-swap{position:relative;width:100%;overflow:hidden;background:var(--coral);aspect-ratio:1.5/1}
+.art-state{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;animation:artSwap .8s steps(1,end) infinite}
+.art-state.art-coral{animation-delay:.4s;opacity:0}
+@keyframes artSwap{0%,49.99%{opacity:1}50%,100%{opacity:0}}
+.product-list{display:grid;grid-template-columns:1fr;gap:28px}
+.product-card{width:100%;margin:0;background:var(--cream)}
+.product-card img{width:100%;height:auto;max-height:none;object-fit:cover;transition:none}
+.product-card:hover img{transform:none}
+.product-card figcaption{padding:18px 22px;font-size:12px}
+@media(max-width:760px){
+ .hero{min-height:0;padding:48px 0 36px}.hero:before{width:82vw;right:0}.hero-inner{width:calc(100% - 36px);grid-template-columns:1fr;gap:12px;text-align:center}.hero-brand{padding:0}.hero-brand img{width:min(68%,300px);margin:auto}.hero-brand p{margin:14px 0 0;font-size:11px}.hero-mascot{width:min(88%,440px);margin:auto;max-height:420px}
+ .intro-grid{grid-template-columns:1fr;gap:30px}
+ .intro-copy{font-size:17px}
+ .intro-wordmark{width:min(270px,70%);margin-bottom:18px}
+ .manifesto-inner{grid-template-columns:1fr;gap:28px}
+ .manifesto-mascot img{width:min(82%,390px);max-height:430px}
+ .visual-art-swap{aspect-ratio:1.5/1}
+ .product-list{gap:20px}
+}
+@media(prefers-reduced-motion:reduce){.art-state{animation:none}.art-state.art-coral{display:none}}
+
+@media(max-width:760px){.portfolio-nav{width:calc(100% - 36px);min-height:68px;gap:16px}.portfolio-brand{font-size:10px;letter-spacing:.14em}.portfolio-links{gap:14px;font-size:8px;letter-spacing:.1em}.wrap{width:calc(100% - 36px)}intro-grid,.manifesto-inner,.visual-grid{grid-template-columns:1fr;gap:30px}.intro h1{font-size:clamp(62px,16vw,105px)}.manifesto h2{font-size:clamp(48px,12vw,80px)}.visual-head{display:block}.visual-head p{margin-top:16px}.visual-main{min-height:320px}.visual-side{grid-template-columns:1fr 1fr;grid-template-rows:220px;min-height:0}.visual-side img{min-height:220px}.product-grid{grid-template-columns:1fr 1fr}.product-card img{height:240px}.closing h2{font-size:clamp(58px,14vw,100px)}.closing-bottom,.footer .wrap{align-items:flex-start;flex-direction:column}}
+@media(max-width:420px){.portfolio-links{gap:9px;font-size:7px}.portfolio-brand{gap:8px;font-size:9px}.product-grid{grid-template-columns:1fr}.product-card img{height:300px}}
+@media(prefers-reduced-motion:reduce){.hero-switch{animation:none}.hero-switch.second{display:none}.product-card img{transition:none}}
+
+@media(max-width:760px){.intro-grid{grid-template-columns:1fr;gap:30px}.manifesto-inner{grid-template-columns:1fr;gap:28px}.manifesto-mascot img{width:min(82%,390px);max-height:430px}.visual-art-swap{aspect-ratio:1.5/1}.product-grid{grid-template-columns:1fr}.product-card img{height:auto}}
+@media(prefers-reduced-motion:reduce){.art-state{animation:none}.art-state.art-coral{display:none}}
+</style>
+</head>
+<body>
+<div class="portfolio-nav-shell">
+  <div class="portfolio-nav">
+    <a class="portfolio-brand" href="index.html" aria-label="Luiz Trix, página inicial"><span class="portfolio-mark" aria-hidden="true"></span> Luiz Trix</a>
+    <nav class="portfolio-links" aria-label="Navegação principal">
+      <a href="index.html">Início</a><a class="active" href="luiz-trix-design.html">Projetos</a><a href="fotografia.html">Fotografia</a>
+      <a class="portfolio-whatsapp" href="https://wa.me/5531982486560?text=Ol%C3%A1%2C%20Luiz%21%20Conheci%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.1 21.7c-1.7 0-3.3-.4-4.8-1.3l-.3-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.2 4.7Zm5.4-7.3c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6s-.7-1.6-1-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.5Z"/></svg><span>Contato</span>
+      </a>
+    </nav>
+  </div>
+</div>
+<main>
+<section class="hero" aria-label="Identidade visual BROWN-NÉ?!">
+  <div class="hero-inner">
+    <div class="hero-brand"><img src="assets/brownne/wordmark-clean.png" alt="BROWN-NÉ?!"><p>Brownies artesanais.<br>Atitude de sobra.</p></div>
+    <img class="hero-mascot" src="assets/brownne/mascote-pdf.png" alt="Mascote brownie BROWN-NÉ?! em pose divertida">
+  </div>
+</section>
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div><div class="eyebrow">Branding · Identidade visual · Packaging</div><h1>Marca de verdade <span>para produto de verdade.</span></h1></div>
+    <div class="intro-copy"><img class="intro-wordmark" src="assets/brownne/wordmark.png" alt="BROWN-NÉ?!"><p>BROWN-NÉ?! é uma marca de brownies artesanais com personalidade de sobra. Uma identidade que mistura humor, apetite e atitude para transformar um doce em uma experiência de marca reconhecível.</p><div class="tags"><span>Estratégia de marca</span><span>Identidade visual</span><span>Personagem</span><span>Embalagem</span><span>Direção de arte</span></div></div>
+  </div>
+</section>
+<section class="manifesto">
+  <div class="wrap manifesto-inner">
+    <div class="manifesto-mascot"><img src="assets/brownne/mascote-pdf.png" alt="Mascote brownie da BROWN-NÉ?!"></div>
+    <div class="manifesto-copy"><div class="eyebrow">01 / Conceito</div><h2>Um brownie.<br>Uma atitude.<br><em>Uma marca impossível de ignorar.</em></h2><p>A proposta foi construir uma marca com voz própria: irreverente, expressiva e direta. O mascote dá rosto ao produto, enquanto as cores vibrantes, o lettering marcante e os grafismos criam um universo visual divertido, sem perder o foco no que importa: brownie de verdade.</p></div>
+  </div>
+</section>
+<section class="visual">
+  <div class="wrap">
+    <div class="visual-head"><div><div class="eyebrow">02 / Universo visual</div><h2>Personalidade<br>em cada detalhe.</h2></div><p>Coral, amarelo e chocolate formam uma combinação energética. O personagem conduz a linguagem e aproxima a marca das pessoas.</p></div>
+    <div class="visual-art-swap" aria-label="Duas versões da arte BROWN-NÉ?!, alternando entre fundo amarelo e coral">
+      <img class="art-state art-yellow" src="assets/brownne/art-yellow.png" alt="Arte BROWN-NÉ?! com fundo amarelo">
+      <img class="art-state art-coral" src="assets/brownne/art-coral.png" alt="Arte BROWN-NÉ?! com fundo coral">
+    </div>
+  </div>
+</section>
+<section class="product-section">
+  <div class="wrap">
+    <div class="visual-head"><div><div class="eyebrow">03 / A marca no mundo</div><h2>Feita para sair<br>da tela.</h2></div><p>As aplicações levam a identidade para o cotidiano: embalagem, adesivos e uniforme de quem coloca a mão na massa.</p></div>
+    <div class="product-list">
+      <figure class="product-card"><img src="assets/brownne/sacola-adesivos.jpg" alt="Sacola BROWN-NÉ?! com adesivos da marca"><figcaption>Sacola + adesivos</figcaption></figure>
+      <figure class="product-card"><img src="assets/brownne/brownie-embalado.jpg" alt="Brownies individuais embalados com adesivos BROWN-NÉ?!"><figcaption>Brownies embalados</figcaption></figure>
+      <figure class="product-card"><img src="assets/brownne/uniforme-equipe.jpg" alt="Uniforme coral com mascote BROWN-NÉ?! estampado nas costas"><figcaption>Uniforme da equipe</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="closing">
+  <div class="wrap">
+    <div class="eyebrow">BROWN-NÉ?! · Projeto de branding</div>
+    <h2>Chocolate.<br>Atitude.<br><span>E pronto, né?!</span></h2>
+    <div class="closing-bottom"><span>Luiz Trix · Design & Branding</span><a href="luiz-trix-design.html">← Voltar ao portfólio</a></div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap"><span>Luiz Trix · Design & Fotografia</span><span>Belo Horizonte · Brasil</span></div></footer>
+</body>
+</html>
