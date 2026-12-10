@@ -31,6 +31,9 @@
 .closing{background:var(--cream);padding:100px 0}.closing h2{font:clamp(56px,10vw,140px)/.82 var(--display);letter-spacing:-.08em;color:var(--red);margin:0;max-width:1000px}.closing-bottom{display:flex;justify-content:space-between;align-items:end;margin-top:70px;gap:30px}.closing-bottom p{max-width:390px;line-height:1.7}.closing-bottom a{border-bottom:1px solid var(--red);padding-bottom:8px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}.footer{background:var(--black);color:#eee;padding:30px 0;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.footer .wrap{display:flex;justify-content:space-between;gap:20px}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:760px){.wrap{width:calc(100% - 36px)}.topbar{height:64px}.topbar nav{gap:12px;font-size:9px}.topbar nav a:nth-child(2){display:none}.hero{min-height:620px}.hero-inner{min-height:550px}.hero-logo{margin:85px 0 28px;width:92%}.hero-bottom,.section-head,.manifesto-grid,.type-showcase,.applications{grid-template-columns:1fr;gap:26px}.hero h1{font-size:clamp(48px,14vw,80px)}.hero p{font-size:14px}.hero-meta{flex-wrap:wrap;gap:12px}.hero-image{height:520px}.section{padding:78px 0}.section-head{margin-bottom:40px}.section h2{font-size:clamp(42px,12vw,68px)}.identity-grid{gap:8px}.logo-card{padding:22px;min-height:145px}.logo-card.stack img{max-height:130px}.palette{grid-template-columns:1fr 1fr;gap:8px}.swatch{height:130px}.art-grid{gap:10px}.art-grid .art{min-height:180px}.art-grid .art.tall{grid-row:auto}.art-grid .art.wide{grid-column:span 2}.applications .large{height:430px}.applications .stack div{height:250px}.campaign-grid{gap:10px}.campaign-grid .wide{height:360px}.campaign-grid .half{height:260px}.closing{padding:75px 0}.closing-bottom{align-items:flex-start;flex-direction:column;margin-top:45px}.footer .wrap{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+.closing-bottom .jobs-cta{display:inline-flex;align-items:center;justify-content:center;background:#111713;color:#A6E22E!important;border:1px solid #111713;padding:15px 22px;text-decoration:none!important;white-space:nowrap;transition:background .2s,color .2s,transform .2s}
+.closing-bottom .jobs-cta:hover{background:#A6E22E;color:#111713!important;transform:translateY(-2px)}
 </style>
 </head>
 <body>
@@ -56,7 +59,11 @@
   </div>
 </div>
 </section>
-<section class="closing"><div class="wrap"><div class="eyebrow">RUPTURA / Identidade autoral</div><h2>Vista quem<br>você é.</h2><div class="closing-bottom"><p>Uma marca para quem entende que identidade não é molde. É construção, escolha e movimento.</p><a href="../luiz-trix-design.html">Luiz Trix · Design & Branding ↗</a></div></div></section>
+<section class="closing"><div class="wrap"><div class="eyebrow">RUPTURA / Identidade autoral</div><h2>Vista quem<br>você é.</h2><div class="closing-bottom">
+  <p>Uma marca para quem entende que identidade não é molde. É construção, escolha e movimento.</p>
+  <a href="../luiz-trix-design.html">Luiz Trix · Design & Branding ↗</a>
+  <a class="jobs-cta" href="https://wa.me/5531982486560?text=Ol%C3%A1%2C%20Luiz%21%20Conheci%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">MANDA JOBS ↗</a>
+</div></div></section>
 </main><footer class="footer"><div class="wrap"><span>Luiz Trix · Design & Branding</span><span>Projeto autoral · RUPTURA</span><span>Belo Horizonte — Brasil</span></div></footer>
 <script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
 </body></html>
